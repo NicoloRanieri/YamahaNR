@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yamaha Nicolò Ranieri </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="font-['Barlow',sans-serif] text-[#1a1a1a] bg-white">
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+      <div class="flex items-center justify-between h-14 md:h-16 px-4 md:px-8 max-w-screen-xl mx-auto">
+
+        <a href="#" class="flex items-center gap-5">
+          <img src="assets/logo.svg" alt="Yamaha" class="h-8 md:h-10 w-auto" />
+
+          <span class="h-6 md:h-10 w-px bg-black/40"></span>
+
+          <img src="assets/anniversary.svg" alt="Anniversario" class="h-8 md:h-10 w-auto" />
+        </a>
+
+
+
+        <nav class="hidden md:flex items-center gap-6">
+          <a href="#" class="text-[11px] font-semibold uppercase tracking-wide text-[#1a1a1a] hover:text-[#E60012] border-b-2 border-transparent hover:border-[#E60012] pb-0.5 transition-all duration-300">I Nostri Modelli</a>
+          <a href="#" class="text-[11px] font-semibold uppercase tracking-wide text-[#1a1a1a] hover:text-[#E60012] border-b-2 border-transparent hover:border-[#E60012] pb-0.5 transition-all duration-300">Accessori</a>
+          <a href="#" class="text-[11px] font-semibold uppercase tracking-wide text-[#1a1a1a] hover:text-[#E60012] border-b-2 border-transparent hover:border-[#E60012] pb-0.5 transition-all duration-300">Abbellimento &amp; Manutenzione</a>
+          <a href="#" class="text-[11px] font-semibold uppercase tracking-wide text-[#1a1a1a] hover:text-[#E60012] border-b-2 border-transparent hover:border-[#E60012] pb-0.5 transition-all duration-300">Event &amp; Experience</a>
+          <a href="#" class="text-[11px] font-semibold uppercase tracking-wide text-[#1a1a1a] hover:text-[#E60012] border-b-2 border-transparent hover:border-[#E60012] pb-0.5 transition-all duration-300">Service &amp; Manutenzione</a>
+        </nav>
+
+        <button id="menu-toggle" class="md:hidden p-2 text-[#1a1a1a]" aria-label="Menu">
+          <span id="hamburger-icon"><i class="fa-solid fa-bars text-xl"></i></span>
+          <span id="close-icon" class="hidden"><i class="fa-solid fa-xmark text-xl"></i></span>
+        </button>
+      </div>
+
+      <!--navbar per mobile-->
+      <div id="mobile-menu" class="md:hidden max-h-0 opacity-0 overflow-hidden transition-all duration-300 bg-white border-t border-gray-100">
+        <nav class="flex flex-col px-4 py-2">
+          <a href="#" class="py-2.5 border-b border-gray-100 text-sm font-semibold uppercase tracking-wide hover:text-[#E60012] transition-colors">I Nostri Modelli</a>
+          <a href="#" class="py-2.5 border-b border-gray-100 text-sm font-semibold uppercase tracking-wide hover:text-[#E60012] transition-colors">Accessori</a>
+          <a href="#" class="py-2.5 border-b border-gray-100 text-sm font-semibold uppercase tracking-wide hover:text-[#E60012] transition-colors">Abbellimento &amp; Manutenzione</a>
+          <a href="#" class="py-2.5 border-b border-gray-100 text-sm font-semibold uppercase tracking-wide hover:text-[#E60012] transition-colors">Event &amp; Experience</a>
+          <a href="#" class="py-2.5 text-sm font-semibold uppercase tracking-wide hover:text-[#E60012] transition-colors">Service &amp; Manutenzione</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ===== HERO ===== -->
+      <section class="relative overflow-hidden">
+        <picture>
+          <source media="(min-width: 768px)" srcset="assets/hero-1900.webp" />
+          <img src="assets/hero-768.webp" alt="Yamaha Hero" class="w-full object-cover h-[55vw] min-h-[320px] max-h-[720px]" />
+        </picture>
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex flex-col justify-end p-6 md:p-14 pb-10 md:pb-16">
+          <p class="text-white/80 text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] mb-2">Vantaggio Moto</p>
+          <h1 class="font-['Barlow_Condensed',sans-serif] text-white text-4xl md:text-6xl lg:text-[68px] font-extrabold uppercase leading-none mb-3 max-w-xl">Riparti con il piede giusto</h1>
+          <p class="text-white/80 text-sm md:text-base max-w-md mb-6 leading-snug">Trasla la gamme della tua concessionaria YZU EasyQ e tiene aggiornato e la prima rata la paghi ad 2026.</p>
+          <a href="#" class="group relative inline-flex w-fit border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-5 py-[10px] overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+            <span class="absolute inset-0 bg-white -translate-x-full group-hover:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+            <span class="relative z-10 flex items-center gap-2">Scopri di più <i class="fa-solid fa-arrow-right text-xs"></i></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===== 2×2 CARD GRID ===== -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-px bg-gray-300">
+
+        <div class="group relative overflow-hidden bg-black cursor-pointer">
+          <picture>
+            <source media="(min-width: 768px)" srcset="assets/domina-i-sentieri-1900.webp" />
+            <img src="assets/domina-i-sentieri-768.webp" alt="Nuova WR125R" class="w-full h-64 md:h-72 object-cover opacity-[0.85] transition-transform duration-500 group-hover:scale-[1.04]" />
+          </picture>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex flex-col justify-end p-5">
+            <p class="text-white/65 text-[10px] font-bold uppercase tracking-[0.16em] mb-1">Domina i sentieri con la</p>
+            <h3 class="font-['Barlow_Condensed',sans-serif] text-white text-2xl md:text-3xl font-extrabold uppercase leading-tight">Nuova WR125R</h3>
+            <div class="mt-3 md:translate-y-2 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-300">
+              <a href="#" class="group/btn relative inline-flex border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-4 py-2 overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+                <span class="absolute inset-0 bg-white -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+                <span class="relative z-10 flex items-center gap-2">Scopri di più <i class="fa-solid fa-arrow-right text-xs"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden bg-black cursor-pointer">
+          <picture>
+            <source media="(min-width: 768px)" srcset="assets/vantaggio-scooter-1900.jpeg" />
+            <img src="assets/vantaggio-scooter-768.jpeg" alt="Riparti" class="w-full h-64 md:h-72 object-cover opacity-[0.85] transition-transform duration-500 group-hover:scale-[1.04]" />
+          </picture>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex flex-col justify-end p-5">
+            <p class="text-white/65 text-[10px] font-bold uppercase tracking-[0.16em] mb-1">Vantaggio Scooter</p>
+            <h3 class="font-['Barlow_Condensed',sans-serif] text-white text-2xl md:text-3xl font-extrabold uppercase leading-tight">Riparti con il piede giusto</h3>
+            <div class="mt-3 md:translate-y-2 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-300">
+              <a href="#" class="group/btn relative inline-flex border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-4 py-2 overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+                <span class="absolute inset-0 bg-white -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+                <span class="relative z-10 flex items-center gap-2">Scopri di più <i class="fa-solid fa-arrow-right text-xs"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden bg-black cursor-pointer">
+          <picture>
+            <source media="(min-width: 768px)" srcset="assets/moto-scooter-1900.webp" />
+            <img src="assets/moto-scooter-768.webp" alt="Vantaggi" class="w-full h-64 md:h-72 object-cover opacity-[0.85] transition-transform duration-500 group-hover:scale-[1.04]" />
+          </picture>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex flex-col justify-end p-5">
+            <p class="text-white/65 text-[10px] font-bold uppercase tracking-[0.16em] mb-1">Moto &amp; Scooter</p>
+            <h3 class="font-['Barlow_Condensed',sans-serif] text-white text-2xl md:text-3xl font-extrabold uppercase leading-tight">Vantaggi</h3>
+            <div class="mt-3 md:translate-y-2 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-300">
+              <a href="#" class="group/btn relative inline-flex border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-4 py-2 overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+                <span class="absolute inset-0 bg-white -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+                <span class="relative z-10 flex items-center gap-2">Scopri di più <i class="fa-solid fa-arrow-right text-xs"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden bg-black cursor-pointer">
+          <picture>
+            <source media="(min-width: 768px)" srcset="assets/whatsapp-1900.webp" />
+            <img src="assets/whatsapp-768.webp" alt="WhatsApp" class="w-full h-64 md:h-72 object-cover opacity-[0.85] transition-transform duration-500 group-hover:scale-[1.04]" />
+          </picture>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex flex-col justify-end p-5">
+            <p class="text-white/65 text-[10px] font-bold uppercase tracking-[0.16em] mb-1">Il tuo collegame diretto con il mondo Yamaha</p>
+            <h3 class="font-['Barlow_Condensed',sans-serif] text-white text-2xl md:text-3xl font-extrabold uppercase leading-tight">Entra nel canale WhatsApp</h3>
+            <div class="mt-3 md:translate-y-2 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-300">
+              <a href="#" class="group/btn relative inline-flex border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-4 py-2 overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+                <span class="absolute inset-0 bg-white -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+                <span class="relative z-10 flex items-center gap-2">Iscriviti ora <i class="fa-solid fa-arrow-right text-xs"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ===== KANDO ===== -->
+      <section class="relative overflow-hidden">
+        <picture>
+          <source media="(min-width: 768px)" srcset="assets/kando-1900.webp" />
+          <img src="assets/kando-768.webp" alt="Spirit of Challenge" class="w-full h-[480px] md:h-[520px] object-cover" />
+        </picture>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-6 md:p-14 pb-10 md:pb-16">
+          <p class="text-[#E60012] text-[10px] font-bold uppercase tracking-[0.2em] mb-2">70 anni di Yamaha – Il progetto</p>
+          <h2 class="font-['Barlow_Condensed',sans-serif] text-white text-4xl md:text-[56px] font-extrabold uppercase leading-none mb-3 max-w-xl">Spirit of Challenge</h2>
+          <p class="text-white/75 text-sm md:text-base max-w-lg mb-6 leading-snug">Quest'anno celebriamo un traguardo straordinario: 70 anni. Un documentario fotografico e un podcast esclusivo.</p>
+          <a href="#" class="group relative inline-flex w-fit border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-5 py-[10px] overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+            <span class="absolute inset-0 bg-white -translate-x-full group-hover:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+            <span class="relative z-10 flex items-center gap-2">Scopri il progetto <i class="fa-solid fa-arrow-right text-xs"></i></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===== LINEUP 2025 ===== -->
+      <section class="relative overflow-hidden bg-[#1a1a1a]">
+        <picture>
+          <source media="(min-width: 768px)" srcset="assets/lineup-1900.webp" />
+          <img src="assets/lineup-768.webp" alt="Lineup 2025" class="w-full h-[420px] md:h-[480px] object-cover opacity-50" />
+        </picture>
+        <div class="absolute inset-0 flex flex-col justify-end p-6 md:p-14 pb-10 md:pb-16">
+          <p class="text-white/55 text-[10px] font-bold uppercase tracking-[0.2em] mb-2">Model Year</p>
+          <h2 class="font-['Barlow_Condensed',sans-serif] text-white text-3xl md:text-5xl font-extrabold uppercase leading-tight mb-3 max-w-lg">Lineup Model Year 2025</h2>
+          <p class="text-white/75 text-sm md:text-base max-w-lg mb-6 leading-snug">Entra nel cuore dell'innovazione: Fabrizio Carzi, PR &amp; Product Head Manager, ti guida alla scoperta delle caratteristiche tecniche, del design e delle performance della nuova gamma 2025.</p>
+          <a href="#" class="group relative inline-flex w-fit border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-5 py-[10px] overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+            <span class="absolute inset-0 bg-white -translate-x-full group-hover:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+            <span class="relative z-10 flex items-center gap-2">Guarda i video <i class="fa-solid fa-arrow-right text-xs"></i></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===== TROVA CONCESSIONARIO ===== -->
+      <section class="bg-[#f4f4f4] py-12 md:py-16 px-4">
+        <div class="max-w-sm mx-auto text-center">
+          <div class="flex items-center justify-center gap-2 mb-5">
+            <i class="fa-solid fa-location-dot text-[#E60012]"></i> 
+            <h2 class="font-['Barlow_Condensed',sans-serif] text-[#1a1a1a] text-xl md:text-2xl font-extrabold uppercase tracking-wide">Trova il tuo concessionario</h2>
+          </div>
+          <div class="flex border border-gray-300 bg-white overflow-hidden">
+            <input type="text" placeholder="Inserisci un indirizzo o una città vicina a te" class="flex-1 px-4 py-3 text-sm text-gray-500 outline-none bg-white font-['Barlow',sans-serif]" />
+            <button class="px-4 text-gray-400 hover:text-[#E60012] transition-colors">
+              <i class="fa-solid fa-magnifying-glass text-sm"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ESPLORA YAMAHA ===== -->
+      <section class="py-12 md:py-16 px-4 md:px-8 max-w-screen-lg mx-auto">
+        <h2 class="font-['Barlow_Condensed',sans-serif] text-[#1a1a1a] text-2xl md:text-3xl font-extrabold uppercase mb-8">Esplora Yamaha</h2>
+        <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-x-4 gap-y-8">
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/moto.webp" alt="Moto" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline">Moto</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/scooter.webp" alt="Scooter" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline">Scooter</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/atv.webp" alt="ATVs" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline">ATVs</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/fuoribordo.jpg" alt="Motori Fuoribordo" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline">Motori Fuoribordo</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/moto-acqua.webp" alt="Moto d'acqua" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline">Moto d'acqua</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/package.webp" alt="Package" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline">Package</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/atv.webp" alt="ATV" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline">ATV &amp; Side by Side</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/leggeri.webp" alt="Veicoli Leggeri" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline leading-tight">Veicoli Leggeri</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/accessori.webp" alt="Accessori" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline">Accessori</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/pulizia.webp" alt="Abbigliamento" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline leading-tight">Abbigliamento &amp; Manutenzione</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/oli.webp" alt="Oil Per Moto" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline">Oil Per Moto</span>
+          </a>
+          <a href="#" class="group flex flex-col items-center gap-2 text-center">
+            <img src="assets/bicycle.webp" alt="Falcia" class="h-14 w-20 object-contain transition-transform duration-300 group-hover:-translate-y-1" />
+            <span class="text-[11px] font-semibold group-hover:underline leading-tight">Falcia e Trattorino</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===== PRENOTA TEST RIDE ===== -->
+      <section class="px-4 md:px-8 pb-10 max-w-screen-xl mx-auto">
+        <h2 class="font-['Barlow_Condensed',sans-serif] text-[#1a1a1a] text-2xl md:text-3xl font-extrabold uppercase mb-6">Prenota un Test Ride</h2>
+        <div class="group relative overflow-hidden cursor-pointer">
+          <img src="assets/prenota-test-ride.webp" alt="Prenota un Test Ride" class="w-full h-64 md:h-80 object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-6">
+            <a href="#" class="group/btn relative inline-flex border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-5 py-[10px] overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+              <span class="absolute inset-0 bg-white -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+              <span class="relative z-10 flex items-center gap-2">Prenota ora <i class="fa-solid fa-arrow-right text-xs"></i></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== EXPERIENCE YAMAHA ===== -->
+      <section class="px-4 md:px-8 pb-10 max-w-screen-xl mx-auto">
+        <h2 class="font-['Barlow_Condensed',sans-serif] text-[#1a1a1a] text-2xl md:text-3xl font-extrabold uppercase mb-6">Experience Yamaha</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-gray-300">
+
+          <div class="group relative overflow-hidden bg-black cursor-pointer">
+            <img src="assets/experience.webp" alt="Girl Full Power" class="w-full h-56 md:h-64 object-cover opacity-80 transition-transform duration-500 group-hover:scale-[1.04]" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex flex-col justify-end p-5">
+              <h3 class="font-['Barlow_Condensed',sans-serif] text-white text-xl md:text-2xl font-extrabold uppercase leading-tight">
+                <span class="text-[#E60012] italic">Girl</span><br />Full Power
+              </h3>
+              <div class="mt-3 md:translate-y-2 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-300">
+                <a href="#" class="group/btn relative inline-flex border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-4 py-2 overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+                  <span class="absolute inset-0 bg-white -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+                  <span class="relative z-10 flex items-center gap-2">Scopri il progetto <i class="fa-solid fa-arrow-right text-xs"></i></span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="group relative overflow-hidden bg-black cursor-pointer">
+            <img src="assets/partner.webp" alt="Partner Tecnici" class="w-full h-56 md:h-64 object-cover opacity-80 transition-transform duration-500 group-hover:scale-[1.04]" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex flex-col justify-end p-5">
+              <h3 class="font-['Barlow_Condensed',sans-serif] text-white text-xl md:text-2xl font-extrabold uppercase leading-tight">Partner Tecnici</h3>
+              <div class="mt-3 md:translate-y-2 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-300">
+                <a href="#" class="group/btn relative inline-flex border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-4 py-2 overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+                  <span class="absolute inset-0 bg-white -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+                  <span class="relative z-10 flex items-center gap-2">Partner Tecnici <i class="fa-solid fa-arrow-right text-xs"></i></span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="group relative overflow-hidden bg-black cursor-pointer">
+            <img src="assets/noleggia.webp" alt="Noleggia" class="w-full h-56 md:h-64 object-cover opacity-80 transition-transform duration-500 group-hover:scale-[1.04]" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex flex-col justify-end p-5">
+              <h3 class="font-['Barlow_Condensed',sans-serif] text-white text-xl md:text-2xl font-extrabold uppercase leading-tight">Iscriviti alla tua Yamaha</h3>
+              <div class="mt-3 md:translate-y-2 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-300">
+                <a href="#" class="group/btn relative inline-flex border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-4 py-2 overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+                  <span class="absolute inset-0 bg-white -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+                  <span class="relative z-10 flex items-center gap-2">Scopri <i class="fa-solid fa-arrow-right text-xs"></i></span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== DESTINATION YAMAHA MOTOR ===== -->
+      <section class="px-4 md:px-8 pb-10 max-w-screen-xl mx-auto">
+        <div class="flex flex-col md:flex-row md:gap-16 md:items-start mb-6">
+          <h2 class="font-['Barlow_Condensed',sans-serif] text-[#1a1a1a] text-2xl md:text-3xl font-extrabold uppercase leading-tight md:min-w-[260px] mb-4 md:mb-0">Destination Yamaha Motor</h2>
+          <div>
+            <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-5">Destination Yamaha Motor è una piattaforma di viaggio online nata e costruita intorno alla passione per la MOBILITÀ e per la NATURA. Abbiamo trovato la soluzione migliore per chi si è stancato di usare le solite piattaforme e per chi cerca esperienze con i nostri prodotti Yamaha.</p>
+            <a href="#" class="group relative inline-flex border border-[#1a1a1a] text-[#1a1a1a] text-[11px] font-bold uppercase tracking-[0.12em] px-5 py-[10px] overflow-hidden transition-colors duration-300 hover:text-white">
+              <span class="absolute inset-0 bg-[#1a1a1a] -translate-x-full group-hover:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+              <span class="relative z-10 flex items-center gap-2">Scopri di più <i class="fa-solid fa-arrow-right text-xs"></i></span>
+            </a>
+          </div>
+        </div>
+        <img src="assets/destination-yamaha.webp" alt="Destination Yamaha Motor" class="w-full h-48 md:h-72 object-cover" />
+      </section>
+
+      <!-- ===== ABOUT US ===== -->
+      <section class="relative overflow-hidden">
+        <img src="assets/about-us.webp" alt="About Us" class="w-full h-[420px] md:h-[500px] object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent flex flex-col justify-end p-6 md:p-14 pb-10 md:pb-16">
+          <h2 class="font-['Barlow_Condensed',sans-serif] text-white text-3xl md:text-5xl font-extrabold uppercase mb-3 max-w-lg">About Us</h2>
+          <p class="text-white/80 text-sm md:text-base max-w-lg mb-6 leading-snug">Che tu voglia CORRERE per emozionarti, NAVIGARE o PEDALARE per scoprire il mondo, GUIDARE per divertirti con la famiglia, COLTIVARE per non sprecare niente, YAMAHA è sempre accanto a te, per arricchire ogni momento della tua vita.</p>
+          <a href="#" class="group relative inline-flex w-fit border border-white text-white text-[11px] font-bold uppercase tracking-[0.12em] px-5 py-[10px] overflow-hidden transition-colors duration-300 hover:text-[#1a1a1a]">
+            <span class="absolute inset-0 bg-white -translate-x-full group-hover:translate-x-0 transition-transform duration-300 pointer-events-none" aria-hidden="true"></span>
+            <span class="relative z-10 flex items-center gap-2">Scopri Yamaha <i class="fa-solid fa-arrow-right text-xs"></i></span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-[#1a1a1a] text-white">
+
+      <!-- Desktop grid -->
+      <div class="hidden md:grid grid-cols-5 gap-8 px-8 lg:px-16 py-12 max-w-screen-xl mx-auto">
+        <div>
+          <h4 class="font-['Barlow_Condensed',sans-serif] font-bold text-base uppercase tracking-wider mb-4">Corporativo</h4>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Chi Siamo</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Team</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">News</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Carriere</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Brochure</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Informazioni Offline</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Concessionarie Ufficiali</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Condizioni di Vendita</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Cookie sui nostri siti</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-['Barlow_Condensed',sans-serif] font-bold text-base uppercase tracking-wider mb-4">B2B</h4>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Accesso al Business</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">MSO Catalogo</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Yamaha Motor School</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Accordi di gara</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Porta la tua azienda</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-['Barlow_Condensed',sans-serif] font-bold text-base uppercase tracking-wider mb-4">Mio Yamaha</h4>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Mio Yamaha IT</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Yamaha Motor Racer</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Yamaha Motor School IT</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Applicazioni mobile</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Noleggio</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Abbigliamento &amp; Manutenzione</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Accessori</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-['Barlow_Condensed',sans-serif] font-bold text-base uppercase tracking-wider mb-4">Supporto</h4>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Help IT</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Supporto Moto</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Reclami e Assistenza</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Portale di Assistenza</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Concessionarie Ufficiali</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Garanzie</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Software aggiornamento</a></li>
+            <li><a href="#" class="text-gray-400 text-xs hover:text-white hover:underline transition-colors">Sicurezza</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-['Barlow_Condensed',sans-serif] font-bold text-base uppercase tracking-wider mb-4">Newsletter</h4>
+          <p class="text-gray-400 text-xs mb-4 leading-relaxed">Iscriviti alla nostra newsletter per rimanere sempre aggiornato sulle ultime novità Yamaha.</p>
+          <div class="flex overflow-hidden">
+            <input type="email" placeholder="La tua email" class="flex-1 px-3 py-2 bg-[#2a2a2a] border border-[#444] border-r-0 text-white text-xs placeholder-gray-500 outline-none font-['Barlow',sans-serif]" />
+            <button class="px-4 py-2 bg-[#E60012] hover:bg-red-700 text-white text-xs font-bold uppercase tracking-widest transition-colors font-['Barlow',sans-serif]">Invia</button>
+          </div>
+          <div class="flex gap-3 mt-5">
+            <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile accordion -->
+      <div class="md:hidden divide-y divide-[#333]">
+
+        <div>
+          <button class="footer-toggle w-full flex items-center justify-between px-4 py-4 text-sm font-bold uppercase tracking-wide text-left">
+            Corporativo <i class="fa-solid fa-plus toggle-icon text-xs transition-transform duration-300"></i>
+          </button>
+          <div class="footer-acc-content max-h-0 overflow-hidden transition-all duration-300">
+            <ul class="px-4 pb-4 flex flex-col gap-2">
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Chi Siamo</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Team</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">News</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Carriere</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Concessionarie Ufficiali</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <button class="footer-toggle w-full flex items-center justify-between px-4 py-4 text-sm font-bold uppercase tracking-wide text-left">
+            B2B <i class="fa-solid fa-plus toggle-icon text-xs transition-transform duration-300"></i>
+          </button>
+          <div class="footer-acc-content max-h-0 overflow-hidden transition-all duration-300">
+            <ul class="px-4 pb-4 flex flex-col gap-2">
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Accesso al Business</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">MSO Catalogo</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Yamaha Motor School</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Accordi di gara</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <button class="footer-toggle w-full flex items-center justify-between px-4 py-4 text-sm font-bold uppercase tracking-wide text-left">
+            Mio Yamaha <i class="fa-solid fa-plus toggle-icon text-xs transition-transform duration-300"></i>
+          </button>
+          <div class="footer-acc-content max-h-0 overflow-hidden transition-all duration-300">
+            <ul class="px-4 pb-4 flex flex-col gap-2">
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Mio Yamaha IT</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Yamaha Motor Racer</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Applicazioni mobile</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Accessori</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <button class="footer-toggle w-full flex items-center justify-between px-4 py-4 text-sm font-bold uppercase tracking-wide text-left">
+            Supporto <i class="fa-solid fa-plus toggle-icon text-xs transition-transform duration-300"></i>
+          </button>
+          <div class="footer-acc-content max-h-0 overflow-hidden transition-all duration-300">
+            <ul class="px-4 pb-4 flex flex-col gap-2">
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Help IT</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Supporto Moto</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Reclami e Assistenza</a></li>
+              <li><a href="#" class="text-gray-400 text-xs hover:underline">Garanzie</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <button class="footer-toggle w-full flex items-center justify-between px-4 py-4 text-sm font-bold uppercase tracking-wide text-left">
+            Newsletter <i class="fa-solid fa-plus toggle-icon text-xs transition-transform duration-300"></i>
+          </button>
+          <div class="footer-acc-content max-h-0 overflow-hidden transition-all duration-300">
+            <div class="px-4 pb-5">
+              <p class="text-gray-400 text-xs mb-3 leading-relaxed">Iscriviti per rimanere aggiornato sulle ultime novità Yamaha.</p>
+              <div class="flex overflow-hidden">
+                <input type="email" placeholder="La tua email" class="flex-1 px-3 py-2 bg-[#2a2a2a] border border-[#444] border-r-0 text-white text-xs placeholder-gray-500 outline-none font-['Barlow',sans-serif]" />
+                <button class="px-4 py-2 bg-[#E60012] text-white text-xs font-bold uppercase font-['Barlow',sans-serif]">Invia</button>
+              </div>
+              <div class="flex gap-3 mt-4">
+                <a href="#" class="text-gray-400 hover:text-white"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white"><i class="fa-brands fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="border-t border-[#333] py-4 px-4 md:px-8 max-w-screen-xl mx-auto flex flex-col md:flex-row items-center justify-between gap-2">
+        <p class="text-[11px] text-gray-500">&copy; Copyright – 2025 Yamaha Motor Europe N.V. – All Rights Reserved</p>
+        <div class="flex gap-4">
+          <a href="#" class="text-[11px] text-gray-500 hover:text-gray-300 hover:underline transition-colors">Informativa sulla privacy</a>
+          <a href="#" class="text-[11px] text-gray-500 hover:text-gray-300 hover:underline transition-colors">Cookies</a>
+          <a href="#" class="text-[11px] text-gray-500 hover:text-gray-300 hover:underline transition-colors">Note legali</a>
+        </div>
+      </div>
+
+    </footer>
+
+  </body>
+</html>
